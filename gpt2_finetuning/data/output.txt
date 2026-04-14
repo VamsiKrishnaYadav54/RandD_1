@@ -1,0 +1,7 @@
+Generated sequences: 262144 | pairs: 524288
+Wrote: 471860 train pairs, 26214 val pairs, 26214 test pairs
+Files:
+- data/train.jsonl
+- data/val.jsonl
+- data/test.jsonl
+- data/meta_with_split.csv

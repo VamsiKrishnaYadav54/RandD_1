@@ -1,0 +1,94 @@
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# -------------------------
+# Environment
+# -------------------------
+.env
+.venv
+env/
+venv/
+
+# -------------------------
+# Jupyter / temp
+# -------------------------
+.ipynb_checkpoints/
+
+# -------------------------
+# Models (VERY IMPORTANT)
+# -------------------------
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Ignore all model directories
+models/
+**/models/
+
+# -------------------------
+# HuggingFace / Transformers
+# -------------------------
+*.jsonl.lock
+
+# -------------------------
+# Checkpoints / Training Outputs
+# -------------------------
+**/checkpoint-*/
+**/checkpoints/
+optimizer.pt
+scheduler.pt
+trainer_state.json
+training_args.bin
+rng_state*
+
+# -------------------------
+# WandB logs
+# -------------------------
+wandb/
+**/wandb/
+
+# -------------------------
+# Slurm logs / outputs
+# -------------------------
+*.out
+*.err
+
+# -------------------------
+# Large generated data (optional)
+# -------------------------
+*.jsonl
+*.csv
+
+# BUT keep important results (override if needed)
+!analysis/*.csv
+!analysis/**/*.csv
+
+# -------------------------
+# Images (keep only results)
+# -------------------------
+# Ignore all images by default
+# *.png
+
+# Keep analysis images
+!analysis/**/*.png
+!outputs/**/*.png
+
+# -------------------------
+# Wheels / binaries
+# -------------------------
+wheels/
+*.whl
+
+# -------------------------
+# System files
+# -------------------------
+.DS_Store
+Thumbs.db
